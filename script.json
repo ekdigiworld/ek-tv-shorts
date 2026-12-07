@@ -1,117 +1,79 @@
 {
-  "channel": "EK TV 1.0",
-  "handle": "@ektvthestoryteller",
-  "series": "Did You Know? Weird Food Origins",
-  "topic": "Why the smiling Goldfish crackers are shaped like fish",
-  "format": {
-    "type": "short",
-    "aspect_ratio": "9:16",
-    "resolution": "1080x1920",
-    "target_duration_sec": 45,
-    "voice": "warm, curious storyteller, fast-paced",
-    "caption_style": "one-to-three words per line, word-synced, bold with highlight on key word",
-    "music": "light playful loop, low volume"
-  },
-  "seo": {
-    "title": "Why Goldfish Crackers Are Shaped Like Fish (It's About His Wife!)",
-    "title_alternatives": [
-      "The Zodiac Secret Behind Goldfish Crackers",
-      "Goldfish Crackers Aren't Fish Because of the Sea. Here's Why.",
-      "He Shaped a Cracker Like a Fish for Love"
-    ],
-    "description": "Ever wondered why Goldfish crackers are shaped like little smiling fish? The popular origin story goes back to Switzerland, where the cracker's founder reportedly chose the fish shape because his wife's zodiac sign was Pisces. A tiny act of love turned into one of the most famous snacks in the world!\n\nSubscribe to EK TV 1.0 for daily weird food origins and accidental food discoveries.\n\n#DidYouKnow #Goldfish #FoodFacts #FoodHistory #Shorts",
-    "tags": [
-      "goldfish crackers",
-      "goldfish cracker origin",
-      "why goldfish crackers are fish shaped",
-      "pisces",
-      "did you know",
-      "food facts",
-      "food origins",
-      "snack history",
-      "Pepperidge Farm",
-      "Kambly",
-      "shorts"
-    ],
-    "hashtags": ["#DidYouKnow", "#Goldfish", "#FoodFacts", "#FoodHistory", "#Shorts"],
-    "category": "Education",
-    "made_for_kids": false
-  },
-  "thumbnail": {
-    "text": "FISH-SHAPED FOR LOVE?",
-    "image_prompt": "Close-up of a pile of orange smiling fish-shaped crackers, one cracker glowing, with a small Pisces zodiac symbol and a tiny red heart floating above it, bright colorful 3D cartoon style, high contrast, vertical"
-  },
-  "scenes": [
-    {
-      "id": 1,
-      "duration_sec": 5,
-      "role": "hook",
-      "narration": "Why is your favorite smiling cracker shaped like a fish? The answer is... a zodiac sign.",
-      "on_screen_text": "WHY A FISH?",
-      "image_prompt": "A giant smiling orange fish-shaped cracker floating in a bright kitchen, 3D cartoon style, cheerful, shallow depth of field, vertical 9:16",
-      "motion": "slow push-in with a small bounce"
-    },
-    {
-      "id": 2,
-      "duration_sec": 7,
-      "role": "setup",
-      "narration": "The story starts in Switzerland, where a baker named Oscar Kambly was making crisp little crackers.",
-      "on_screen_text": "SWITZERLAND",
-      "image_prompt": "A cozy Swiss bakery with snowy mountains outside the window, a friendly baker in an apron holding a tray of crackers, 3D cartoon style, warm lighting, vertical 9:16",
-      "motion": "pan up from tray to baker"
-    },
-    {
-      "id": 3,
-      "duration_sec": 8,
-      "role": "reveal",
-      "narration": "So why a fish? According to the popular story, his wife was born under the sign of Pisces, the fish.",
-      "on_screen_text": "HIS WIFE = PISCES",
-      "image_prompt": "A smiling baker looking lovingly at his wife, a glowing Pisces zodiac constellation of two fish in the night sky above them, 3D cartoon style, soft magical glow, vertical 9:16",
-      "motion": "zoom toward the glowing constellation"
-    },
-    {
-      "id": 4,
-      "duration_sec": 7,
-      "role": "payoff",
-      "narration": "A simple, sweet gesture. He turned his love for her into a tiny fish-shaped snack.",
-      "on_screen_text": "A SNACK MADE WITH LOVE",
-      "image_prompt": "Hands pressing a fish-shaped cookie cutter into cracker dough with tiny hearts floating up, 3D cartoon style, warm tones, vertical 9:16",
-      "motion": "gentle float with hearts rising"
-    },
-    {
-      "id": 5,
-      "duration_sec": 8,
-      "role": "spread",
-      "narration": "Years later, an American entrepreneur, Margaret Rudkin of Pepperidge Farm, tasted them while traveling and brought the idea home to the United States.",
-      "on_screen_text": "FROM SWISS ALPS TO AMERICA",
-      "image_prompt": "A woman in vintage 1950s clothing holding a small fish-shaped cracker, an airplane and a map with a dotted line from Switzerland to the USA in the background, 3D cartoon style, vertical 9:16",
-      "motion": "slide along the dotted map line"
-    },
-    {
-      "id": 6,
-      "duration_sec": 6,
-      "role": "twist",
-      "narration": "And that famous little smile? That became the signature look of the American Goldfish.",
-      "on_screen_text": "THE SMILE",
-      "image_prompt": "Extreme close-up of a single orange cheddar fish cracker with a tiny cartoon smile and eye, sparkling, 3D cartoon style, vertical 9:16",
-      "motion": "quick punch-in on the smile"
-    },
-    {
-      "id": 7,
-      "duration_sec": 4,
-      "role": "outro",
-      "narration": "Next time you grab a handful, remember: it started with love. Follow for more weird food origins!",
-      "on_screen_text": "FOLLOW FOR MORE",
-      "image_prompt": "A cheerful bowl overflowing with smiling fish crackers with a small red heart above, bright background, 3D cartoon style, vertical 9:16",
-      "motion": "pull back with confetti"
-    }
+  "title": "Why Goldfish Crackers Are Shaped Like Fish",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "sources": [
+    "Pepperidge Farm brand history: Margaret Rudkin found the Swiss fish-shaped cracker while visiting Switzerland in the late 1950s and brought it to the US; Goldfish launched in the US in 1962",
+    "Wikipedia, 'Goldfish (cracker)': the Swiss cracker was made by the Kambly company; the fish shape is popularly said to honor the zodiac sign (Pisces) of the Swiss founder's wife (a widely repeated story, not firmly documented, so the script says 'the story goes')"
   ],
-  "full_narration": "Why is your favorite smiling cracker shaped like a fish? The answer is... a zodiac sign. The story starts in Switzerland, where a baker named Oscar Kambly was making crisp little crackers. So why a fish? According to the popular story, his wife was born under the sign of Pisces, the fish. A simple, sweet gesture. He turned his love for her into a tiny fish-shaped snack. Years later, an American entrepreneur, Margaret Rudkin of Pepperidge Farm, tasted them while traveling and brought the idea home to the United States. And that famous little smile? That became the signature look of the American Goldfish. Next time you grab a handful, remember: it started with love. Follow for more weird food origins!",
-  "fact_check_note": "The Pisces story is the widely repeated origin tale, not a rigorously documented fact, so the narration uses 'according to the popular story'. Verify against Pepperidge Farm or Kambly sources before publishing.",
-  "publish": {
-    "upload_as": "short",
-    "privacy": "public",
-    "language": "en",
-    "pinned_comment": "Which zodiac-inspired snack story should we cover next?"
-  }
+  "lines": [
+    {
+      "text": "Why is your favorite smiling snack cracker shaped like a fish?"
+    },
+    {
+      "text": "Well, the story goes it's because of a zodiac sign."
+    },
+    {
+      "text": "See, this all started in Switzerland,"
+    },
+    {
+      "text": "where a baker was making tiny, crunchy crackers."
+    },
+    {
+      "text": "And when he needed a shape,"
+    },
+    {
+      "text": "he thought of his wife."
+    },
+    {
+      "text": "She was born under Pisces,"
+    },
+    {
+      "text": "which is symbolized by, you guessed it, a fish."
+    },
+    {
+      "text": "So he cut the crackers into little fish,"
+    },
+    {
+      "text": "just as a sweet nod to her."
+    },
+    {
+      "text": "Then, in the late nineteen fifties,",
+      "caps": "Then, | in the late | 1950s,"
+    },
+    {
+      "text": "an American businesswoman named Margaret Rudkin"
+    },
+    {
+      "text": "tasted them on a trip to Switzerland,"
+    },
+    {
+      "text": "and she was hooked."
+    },
+    {
+      "text": "So she brought the idea home to Pepperidge Farm,"
+    },
+    {
+      "text": "and by nineteen sixty-two,",
+      "caps": "and by | 1962,"
+    },
+    {
+      "text": "Goldfish crackers hit American shelves,"
+    },
+    {
+      "text": "with a smile added for good measure."
+    },
+    {
+      "text": "Which means that every handful you munch",
+      "gap": 0.1
+    },
+    {
+      "text": "started out as a love note shaped like a fish.",
+      "gap": 0.3
+    }
+  ]
 }
